@@ -44,9 +44,9 @@ env/
 *.npy
 *.npz
 
-# Track bundled FL training data so others can run out of the box
+# Track only the bundled (perturbed) FL1 data so others can run out of the box
 !/SynEnergy/Data/Power/
-!/SynEnergy/Data/Power/**
+!/SynEnergy/Data/Power/FL1_*.npy
 
 # Analysis outputs generated locally
 /Analysis/Result/
@@ -73,3 +73,9 @@ env/
 *.tgz
 *.rar
 *.7z
+
+
+# Everything else under Data/Power stays local (private source data, splits, secrets)
+/SynEnergy/Data/Power/*
+!/SynEnergy/Data/Power/FL1_*.npy
+/SynEnergy/Baseline/fms-dgt/data/public/time_series/*.parquet

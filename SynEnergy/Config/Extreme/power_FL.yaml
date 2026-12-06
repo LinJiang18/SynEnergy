@@ -1,4 +1,4 @@
-# SynEnergy FL (FL1 10k) — unified backbone + ControlNet config.
+# SynEnergy FL1 (10k households) — unified backbone + ControlNet config.
 # Stage 1 & 2 share the same --name and this file.
 #
 # Stage 1 backbone:
@@ -167,9 +167,9 @@ stage2:
       graph_lr: 1.0e-3
       graph_epochs: 50
       graph_ckpt: graph.pt
-      affinity_path: ./Data/Power/FL1_tract_spatial_matrix_56.npy
-      spatial_affinity_path: ./Data/Power/FL1_tract_spatial_matrix_56.npy
-      attribute_affinity_path: ./Data/Power/FL1_tract_attribute_matrix_56.npy
+      affinity_path: ./Data/Power/FL1_region_spatial_matrix_56.npy
+      spatial_affinity_path: ./Data/Power/FL1_region_spatial_matrix_56.npy
+      attribute_affinity_path: ./Data/Power/FL1_region_attribute_matrix_56.npy
       max_hop: 2
       edge_eps: 0.0
       eps: 1.0e-8

@@ -22,6 +22,8 @@ Official implementation of **SynEnergy**, a two-stage diffusion framework for **
 
 **Bundled data:** `SynEnergy/Data/Power/FL1_seq_180_sample_10000.npy`
 
+> **Note on the data.** For privacy, the bundled FL1 dataset is a perturbed, de-identified version of the household data used in the paper: values are rescaled to a unitless [0, 1] range with per-household random scaling and noise, and region IDs and affinity matrices are randomly permuted and perturbed. The pipeline runs unchanged on it, but the metrics will differ somewhat from those reported in the paper.
+
 ---
 
 ## Setup
@@ -124,9 +126,9 @@ Main artifacts are written to `SynEnergy/OUTPUT/power_FL1/`. Below are the **key
 | File | Description |
 |------|-------------|
 | `origin_data_norm_power_FL1.npy` | Original training sequences (MinMax-normalized) |
-| `origin_data_unnorm_power_FL1.npy` | Original training sequences (denormalized, physical scale) |
+| `origin_data_unnorm_power_FL1.npy` | Original training sequences (denormalized, original data scale) |
 | `generate_data_norm_power_FL1.npy` | Generated synthetic sequences (MinMax-normalized) |
-| `generate_data_unnorm_power_FL1.npy` | Generated synthetic sequences (denormalized, physical scale) |
+| `generate_data_unnorm_power_FL1.npy` | Generated synthetic sequences (denormalized, original data scale) |
 
 ---
 

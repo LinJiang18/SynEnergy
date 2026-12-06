@@ -1099,7 +1099,7 @@ def _add_step2_args(p: argparse.ArgumentParser) -> None:
     p.add_argument(
         "--affinity_path",
         type=str,
-        default="./Data/Power/FL1_tract_distance_matrix_56.npy",
+        default="./Data/Power/FL1_region_spatial_matrix_56.npy",
         help="Affinity M; step2 keeps 0/1/2-hop edges as weighted adjacency A",
     )
     p.add_argument(
