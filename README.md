@@ -1,5 +1,7 @@
 # SynEnergy: Anomaly Semantic-Guided Diffusion for Synthetic Energy Data Generation
 
+**Accepted at KDD 2027 (AI for Sciences Track, Oral)**
+
 Official implementation of **SynEnergy**, a two-stage diffusion framework for **anomaly-preserving synthetic energy data generation**.
 
 - **HG-ASL** learns region-specific anomaly semantics from residual consumption patterns and cross-region dependencies.
